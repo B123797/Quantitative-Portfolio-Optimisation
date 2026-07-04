@@ -143,7 +143,7 @@ The cumulative wealth curves illustrate the long-term performance of each portfo
 Monte Carlo simulation and analytical optimisation were combined to construct the Efficient Frontier.
 
 <p align="center">
-<img src="figures/efficient_frontier.png" width="800">
+<img src="figures/efficient_frontier_comparison.png" width="800">
 </p>
 
 The Maximum Sharpe and Minimum Variance portfolios both lie on the efficient frontier, demonstrating that the optimisation procedures successfully identified efficient allocations.
