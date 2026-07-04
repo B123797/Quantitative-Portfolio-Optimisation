@@ -236,7 +236,7 @@ Multi-Asset-Portfolio-Optimisation/
 │   ├── optimisation.py
 │   ├── portfolio.py
 │   ├── rebalance.py
-│   └── visualization.py
+│   └── visualisation.py
 │
 ├── requirements.txt
 ├── LICENSE
